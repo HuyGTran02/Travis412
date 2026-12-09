@@ -21,5 +21,10 @@ public class SimpleCalculatorTest {
 	    SimpleCalculator calc = new SimpleCalculator();
 	    assertEquals(15, calc.multiply(5, 3));
 	}
+	@Test
+	public void testDivide() {
+	    SimpleCalculator calc = new SimpleCalculator();
+	    assertEquals(4, calc.divide(12, 3));
+	}
 }
 
